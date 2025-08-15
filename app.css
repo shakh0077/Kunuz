@@ -1,0 +1,51 @@
+a {
+  margin-left: 35px;
+  text-decoration: none;
+  color: white;
+  transition: all 0.5s;
+}
+a:hover {
+  color: blue;
+  transition: all 0.5s;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+button {
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+}
+.catigori{
+    display: block;
+}
+
+.con{
+  background: linear-gradient(90deg, rgb(214, 206, 206), rgb(51, 49, 49));
+
+}
+
+.box{
+    color: white;
+    padding: 25px 35px;
+    background: url(https://storage.needpix.com/rsynced_images/background-2026105_1280.jpg)
+}
+.navbar {
+    max-width: 1440px;
+    margin: 0 auto;
+    width: 100%;
+  display: flex;
+  align-items: center;
+  padding: 20px 35px;
+  justify-content: space-between;
+}
+
+
+
+@media (max-width:708px) {
+    .catigori{
+        display: none;
+    }
+}
